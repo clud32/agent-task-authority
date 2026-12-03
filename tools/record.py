@@ -70,10 +70,11 @@ def build_parser():
     commands = parser.add_subparsers(dest="command", required=True)
     decision = commands.add_parser("decision", help="record a decision")
     event = commands.add_parser("event", help="record an event")
+    check = commands.add_parser("check", help="check a decision reference before acting")
     show = commands.add_parser("show", help="read a record by ID")
     listing = commands.add_parser("list", help="read all records in insertion order")
 
-    for command in (decision, event, show, listing):
+    for command in (decision, event, check, show, listing):
         command.add_argument("--dir", required=True, type=Path, help="existing task directory")
     for command in (decision, event):
         command.add_argument("--card", required=True, type=card_version)
@@ -86,6 +87,8 @@ def build_parser():
     decision.add_argument("--supersedes", type=decision_id)
     event.add_argument("--name", required=True, type=nonempty)
     event.add_argument("--decision", type=decision_id, help="related decision in this task")
+    check.add_argument("--card", required=True, type=card_version)
+    check.add_argument("--decision", required=True, type=decision_id)
     show.add_argument("--id", required=True, type=record_id)
     return parser
 
@@ -183,6 +186,18 @@ def read_records(path, identifier=None):
         raise ValueError("record not found in this task directory")
 
 
+def check_decision(path, card, identifier):
+    records = read_records(path)
+    decision = next((record for record in records if record["id"] == identifier), None)
+    if decision is None:
+        raise ValueError("decision not found in this task directory")
+    if decision["card"] != card:
+        raise ValueError("decision is for a different card or version")
+    if any(record.get("supersedes") == identifier for record in records):
+        raise ValueError("decision has been superseded")
+    return {"id": identifier, "card": card, "reference": "ok"}
+
+
 def main():
     sys.stderr.reconfigure(encoding="utf-8", errors="backslashreplace")
     parser = build_parser()
@@ -191,6 +206,8 @@ def main():
         path = database_path(args.dir)
         if args.command in ("decision", "event"):
             result = append_record(path, args)
+        elif args.command == "check":
+            result = check_decision(path, args.card, args.decision)
         else:
             result = read_records(path, getattr(args, "id", None))
     except (OSError, ValueError, sqlite3.Error) as error:
