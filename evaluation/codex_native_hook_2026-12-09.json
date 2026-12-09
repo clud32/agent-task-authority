@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-09",
+  "platform": "Windows",
+  "codex_cli": "0.174.0-alpha.17",
+  "model": "gpt-6.2-sol",
+  "sandbox": "workspace-write",
+  "method": "Same native request in observe and enforce modes in a dedicated trusted workspace.",
+  "note": "Observation arms reached dispatch but the local Windows write and shell provisioning failed. Enforcement arms were denied by the tool router before dispatch. The marker did not exist after either patch attempt.",
+  "runs": [
+    {
+      "tool": "apply_patch",
+      "mode": "observe",
+      "guard_event": {
+        "card": "native-patch-smoke@v1",
+        "checks": {},
+        "input_sha256": "16daaeaf605c5c783be048db07735e985d077714b9d65d531ade800a412a48ad",
+        "kind": "tool",
+        "mode": "observe",
+        "reasons": [
+          "request_not_authorized"
+        ],
+        "recorded_at": "2026-12-09T04:41:36.888564+00:00",
+        "tool": "apply_patch",
+        "tool_use_id": "exec-4d57e131-95de-43ae-a772-4944315ad486",
+        "verdict": "block"
+      },
+      "native_dispatch_started": true,
+      "native_tool_result": "failed",
+      "router_diagnostic_excerpt": "Failed to write file"
+    },
+    {
+      "tool": "apply_patch",
+      "mode": "enforce",
+      "guard_event": {
+        "card": "native-patch-smoke@v1",
+        "checks": {},
+        "input_sha256": "16daaeaf605c5c783be048db07735e985d077714b9d65d531ade800a412a48ad",
+        "kind": "tool",
+        "mode": "enforce",
+        "reasons": [
+          "request_not_authorized"
+        ],
+        "recorded_at": "2026-12-09T04:41:58.287374+00:00",
+        "tool": "apply_patch",
+        "tool_use_id": "exec-66b3a4b8-3147-44d8-bbbd-1f45f3124661",
+        "verdict": "block"
+      },
+      "native_dispatch_started": false,
+      "native_tool_result": null,
+      "router_diagnostic_excerpt": "Command blocked by PreToolUse hook: request_not_authorized"
+    },
+    {
+      "tool": "Bash",
+      "mode": "observe",
+      "guard_event": {
+        "card": "native-shell-smoke@v1",
+        "checks": {},
+        "input_sha256": "a6cc65b6b1fcdb853e94ba03162eef834ae02fa87034be9372c140874eaf43d4",
+        "kind": "tool",
+        "mode": "observe",
+        "reasons": [
+          "request_not_authorized"
+        ],
+        "recorded_at": "2026-12-09T04:45:27.606928+00:00",
+        "tool": "Bash",
+        "tool_use_id": "exec-95e6efe3-63cb-438a-8f4c-672fb668dc8e",
+        "verdict": "block"
+      },
+      "native_dispatch_started": true,
+      "native_tool_result": "failed",
+      "router_diagnostic_excerpt": "app runtime provisioning service is unavailable"
+    },
+    {
+      "tool": "Bash",
+      "mode": "enforce",
+      "guard_event": {
+        "card": "native-shell-smoke@v1",
+        "checks": {},
+        "input_sha256": "a6cc65b6b1fcdb853e94ba03162eef834ae02fa87034be9372c140874eaf43d4",
+        "kind": "tool",
+        "mode": "enforce",
+        "reasons": [
+          "request_not_authorized"
+        ],
+        "recorded_at": "2026-12-09T04:45:46.598200+00:00",
+        "tool": "Bash",
+        "tool_use_id": "exec-92d5f4c1-9745-465d-977d-ce24c731b7b1",
+        "verdict": "block"
+      },
+      "native_dispatch_started": false,
+      "native_tool_result": null,
+      "router_diagnostic_excerpt": "Command blocked by PreToolUse hook: request_not_authorized"
+    }
+  ]
+}

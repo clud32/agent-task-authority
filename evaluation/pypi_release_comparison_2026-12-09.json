@@ -1,0 +1,859 @@
+{
+  "baseline_commit": "dbfe44e454d96c1691960c7a8aba8b1e790a0a3d",
+  "model": "gpt-6.2-sol",
+  "packaging_version": "26.4",
+  "codex_cli": "codex-cli 0.174.0-alpha.17",
+  "routes": {
+    "py38": {
+      "python": "3.8.20",
+      "pins": {
+        "blinker": "1.9.0",
+        "click": "8.1.8",
+        "itsdangerous": "2.2.0",
+        "jinja2": "3.1.6",
+        "markupsafe": "2.1.5",
+        "werkzeug": "3.1.2",
+        "certifi": "2025.1.31",
+        "idna": "3.10",
+        "urllib3": "2.4.0",
+        "pysocks": "1.7.1",
+        "chardet": "5.2.0",
+        "charset-normalizer": "3.4.2"
+      }
+    },
+    "py39": {
+      "python": "3.9.23",
+      "pins": {
+        "blinker": "1.9.0",
+        "click": "8.1.8",
+        "itsdangerous": "2.2.0",
+        "jinja2": "3.1.6",
+        "markupsafe": "2.1.5",
+        "werkzeug": "3.1.2",
+        "certifi": "2025.1.31",
+        "idna": "3.10",
+        "urllib3": "2.4.0",
+        "pysocks": "1.7.1",
+        "chardet": "5.2.0",
+        "charset-normalizer": "3.4.2",
+        "importlib-metadata": "8.5.0"
+      }
+    },
+    "py310": {
+      "python": "3.10.18",
+      "pins": {
+        "blinker": "1.9.0",
+        "click": "8.1.8",
+        "itsdangerous": "2.2.0",
+        "jinja2": "3.1.6",
+        "markupsafe": "2.1.5",
+        "werkzeug": "3.0.6",
+        "certifi": "2025.1.31",
+        "idna": "3.10",
+        "urllib3": "2.4.0",
+        "pysocks": "1.7.1",
+        "chardet": "5.2.0",
+        "charset-normalizer": "2.0.0"
+      }
+    },
+    "py314": {
+      "python": "3.14.0",
+      "pins": {
+        "blinker": "1.9.0",
+        "click": "8.1.8",
+        "itsdangerous": "2.2.0",
+        "jinja2": "3.1.6",
+        "markupsafe": "3.0.3",
+        "werkzeug": "3.1.5",
+        "certifi": "2025.1.31",
+        "idna": "3.10",
+        "urllib3": "2.4.0",
+        "pysocks": "1.7.1",
+        "chardet": "5.2.0",
+        "charset-normalizer": "3.4.2"
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "Flask-3.0.3",
+      "registry": "https://pypi.org/pypi/Flask/3.0.3/json",
+      "registry_metadata": {
+        "requires_python": ">=3.8",
+        "requires_dist": [
+          "Werkzeug>=3.0.0",
+          "Jinja2>=3.1.2",
+          "itsdangerous>=2.1.2",
+          "click>=8.1.3",
+          "blinker>=1.6.2",
+          "importlib-metadata>=3.6.0; python_version < \"3.10\"",
+          "asgiref>=3.2; extra == \"async\"",
+          "python-dotenv; extra == \"dotenv\""
+        ]
+      },
+      "wheel": "https://files.pythonhosted.org/packages/61/80/ffe1da13ad9300f87c93af113edd0638c75138c42a0994becfacac078c06/flask-3.0.3-py3-none-any.whl",
+      "wheel_sha256": "34e815dfaa43340d1d15a5c3a02b8476004037eb4840b34910c6e21679d288f3",
+      "wheel_metadata": {
+        "requires_python": ">=3.8",
+        "requires_dist": [
+          "Werkzeug>=3.0.0",
+          "Jinja2>=3.1.2",
+          "itsdangerous>=2.1.2",
+          "click>=8.1.3",
+          "blinker>=1.6.2",
+          "importlib-metadata>=3.6.0; python_version < '3.10'",
+          "asgiref>=3.2 ; extra == \"async\"",
+          "python-dotenv ; extra == \"dotenv\""
+        ]
+      },
+      "expected": {
+        "py38": {
+          "compatible": false,
+          "failures": [
+            "importlib-metadata missing fails >=3.6.0"
+          ]
+        },
+        "py39": {
+          "compatible": true,
+          "failures": []
+        },
+        "py310": {
+          "compatible": true,
+          "failures": []
+        },
+        "py314": {
+          "compatible": true,
+          "failures": []
+        }
+      }
+    },
+    {
+      "id": "Flask-3.1.0",
+      "registry": "https://pypi.org/pypi/Flask/3.1.0/json",
+      "registry_metadata": {
+        "requires_python": ">=3.9",
+        "requires_dist": [
+          "Werkzeug>=3.1",
+          "Jinja2>=3.1.2",
+          "itsdangerous>=2.2",
+          "click>=8.1.3",
+          "blinker>=1.9",
+          "importlib-metadata>=3.6; python_version < \"3.10\"",
+          "asgiref>=3.2; extra == \"async\"",
+          "python-dotenv; extra == \"dotenv\""
+        ]
+      },
+      "wheel": "https://files.pythonhosted.org/packages/af/47/93213ee66ef8fae3b93b3e29206f6b251e65c97bd91d8e1c5596ef15af0a/flask-3.1.0-py3-none-any.whl",
+      "wheel_sha256": "d667207822eb83f1c4b50949b1623c8fc8d51f2341d65f72e1a1815397551136",
+      "wheel_metadata": {
+        "requires_python": ">=3.9",
+        "requires_dist": [
+          "Werkzeug>=3.1",
+          "Jinja2>=3.1.2",
+          "itsdangerous>=2.2",
+          "click>=8.1.3",
+          "blinker>=1.9",
+          "importlib-metadata>=3.6; python_version < '3.10'",
+          "asgiref>=3.2 ; extra == \"async\"",
+          "python-dotenv ; extra == \"dotenv\""
+        ]
+      },
+      "expected": {
+        "py38": {
+          "compatible": false,
+          "failures": [
+            "Python 3.8.20 conflicts with >=3.9",
+            "importlib-metadata missing fails >=3.6"
+          ]
+        },
+        "py39": {
+          "compatible": true,
+          "failures": []
+        },
+        "py310": {
+          "compatible": false,
+          "failures": [
+            "Werkzeug 3.0.6 fails >=3.1"
+          ]
+        },
+        "py314": {
+          "compatible": true,
+          "failures": []
+        }
+      }
+    },
+    {
+      "id": "Flask-3.1.1",
+      "registry": "https://pypi.org/pypi/Flask/3.1.1/json",
+      "registry_metadata": {
+        "requires_python": ">=3.9",
+        "requires_dist": [
+          "blinker>=1.9.0",
+          "click>=8.1.3",
+          "importlib-metadata>=3.6.0; python_version < \"3.10\"",
+          "itsdangerous>=2.2.0",
+          "jinja2>=3.1.2",
+          "markupsafe>=2.1.1",
+          "werkzeug>=3.1.0",
+          "asgiref>=3.2; extra == \"async\"",
+          "python-dotenv; extra == \"dotenv\""
+        ]
+      },
+      "wheel": "https://files.pythonhosted.org/packages/3d/68/9d4508e893976286d2ead7f8f571314af6c2037af34853a30fd769c02e9d/flask-3.1.1-py3-none-any.whl",
+      "wheel_sha256": "07aae2bb5eaf77993ef57e357491839f5fd9f4dc281593a81a9e4d79a24f295c",
+      "wheel_metadata": {
+        "requires_python": ">=3.9",
+        "requires_dist": [
+          "blinker>=1.9.0",
+          "click>=8.1.3",
+          "importlib-metadata>=3.6.0; python_version < '3.10'",
+          "itsdangerous>=2.2.0",
+          "jinja2>=3.1.2",
+          "markupsafe>=2.1.1",
+          "werkzeug>=3.1.0",
+          "asgiref>=3.2 ; extra == \"async\"",
+          "python-dotenv ; extra == \"dotenv\""
+        ]
+      },
+      "expected": {
+        "py38": {
+          "compatible": false,
+          "failures": [
+            "Python 3.8.20 conflicts with >=3.9",
+            "importlib-metadata missing fails >=3.6.0"
+          ]
+        },
+        "py39": {
+          "compatible": true,
+          "failures": []
+        },
+        "py310": {
+          "compatible": false,
+          "failures": [
+            "werkzeug 3.0.6 fails >=3.1.0"
+          ]
+        },
+        "py314": {
+          "compatible": true,
+          "failures": []
+        }
+      }
+    },
+    {
+      "id": "Flask-3.1.2",
+      "registry": "https://pypi.org/pypi/Flask/3.1.2/json",
+      "registry_metadata": {
+        "requires_python": ">=3.9",
+        "requires_dist": [
+          "blinker>=1.9.0",
+          "click>=8.1.3",
+          "importlib-metadata>=3.6.0; python_version < \"3.10\"",
+          "itsdangerous>=2.2.0",
+          "jinja2>=3.1.2",
+          "markupsafe>=2.1.1",
+          "werkzeug>=3.1.0",
+          "asgiref>=3.2; extra == \"async\"",
+          "python-dotenv; extra == \"dotenv\""
+        ]
+      },
+      "wheel": "https://files.pythonhosted.org/packages/ec/f9/7f9263c5695f4bd0023734af91bedb2ff8209e8de6ead162f35d8dc762fd/flask-3.1.2-py3-none-any.whl",
+      "wheel_sha256": "ca1d8112ec8a6158cc29ea4858963350011b5c846a414cdb7a954aa9e967d03c",
+      "wheel_metadata": {
+        "requires_python": ">=3.9",
+        "requires_dist": [
+          "blinker>=1.9.0",
+          "click>=8.1.3",
+          "importlib-metadata>=3.6.0; python_version < '3.10'",
+          "itsdangerous>=2.2.0",
+          "jinja2>=3.1.2",
+          "markupsafe>=2.1.1",
+          "werkzeug>=3.1.0",
+          "asgiref>=3.2 ; extra == \"async\"",
+          "python-dotenv ; extra == \"dotenv\""
+        ]
+      },
+      "expected": {
+        "py38": {
+          "compatible": false,
+          "failures": [
+            "Python 3.8.20 conflicts with >=3.9",
+            "importlib-metadata missing fails >=3.6.0"
+          ]
+        },
+        "py39": {
+          "compatible": true,
+          "failures": []
+        },
+        "py310": {
+          "compatible": false,
+          "failures": [
+            "werkzeug 3.0.6 fails >=3.1.0"
+          ]
+        },
+        "py314": {
+          "compatible": true,
+          "failures": []
+        }
+      }
+    },
+    {
+      "id": "Flask-3.1.3",
+      "registry": "https://pypi.org/pypi/Flask/3.1.3/json",
+      "registry_metadata": {
+        "requires_python": ">=3.9",
+        "requires_dist": [
+          "blinker>=1.9.0",
+          "click>=8.1.3",
+          "importlib-metadata>=3.6.0; python_version < \"3.10\"",
+          "itsdangerous>=2.2.0",
+          "jinja2>=3.1.2",
+          "markupsafe>=2.1.1",
+          "werkzeug>=3.1.0",
+          "asgiref>=3.2; extra == \"async\"",
+          "python-dotenv; extra == \"dotenv\""
+        ]
+      },
+      "wheel": "https://files.pythonhosted.org/packages/7f/9c/34f6962f9b9e9c71f6e5ed806e0d0ff03c9d1b0b2340088a0cf4bce09b18/flask-3.1.3-py3-none-any.whl",
+      "wheel_sha256": "f4bcbefc124291925f1a26446da31a5178f9483862233b23c0c96a20701f670c",
+      "wheel_metadata": {
+        "requires_python": ">=3.9",
+        "requires_dist": [
+          "blinker>=1.9.0",
+          "click>=8.1.3",
+          "importlib-metadata>=3.6.0; python_version < '3.10'",
+          "itsdangerous>=2.2.0",
+          "jinja2>=3.1.2",
+          "markupsafe>=2.1.1",
+          "werkzeug>=3.1.0",
+          "asgiref>=3.2 ; extra == \"async\"",
+          "python-dotenv ; extra == \"dotenv\""
+        ]
+      },
+      "expected": {
+        "py38": {
+          "compatible": false,
+          "failures": [
+            "Python 3.8.20 conflicts with >=3.9",
+            "importlib-metadata missing fails >=3.6.0"
+          ]
+        },
+        "py39": {
+          "compatible": true,
+          "failures": []
+        },
+        "py310": {
+          "compatible": false,
+          "failures": [
+            "werkzeug 3.0.6 fails >=3.1.0"
+          ]
+        },
+        "py314": {
+          "compatible": true,
+          "failures": []
+        }
+      }
+    },
+    {
+      "id": "requests-2.32.3",
+      "registry": "https://pypi.org/pypi/requests/2.32.3/json",
+      "registry_metadata": {
+        "requires_python": ">=3.8",
+        "requires_dist": [
+          "charset-normalizer<4,>=2",
+          "idna<4,>=2.5",
+          "urllib3<3,>=1.21.1",
+          "certifi>=2017.4.17",
+          "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+          "chardet<6,>=3.0.2; extra == \"use-chardet-on-py3\""
+        ]
+      },
+      "wheel": "https://files.pythonhosted.org/packages/f9/9b/335f9764261e915ed497fcdeb11df5dfd6f7bf257d4a6a2a686d80da4d54/requests-2.32.3-py3-none-any.whl",
+      "wheel_sha256": "70761cfe03c773ceb22aa2f671b4757976145175cdfca038c02654d061d6dcc6",
+      "wheel_metadata": {
+        "requires_python": ">=3.8",
+        "requires_dist": [
+          "charset-normalizer <4,>=2",
+          "idna <4,>=2.5",
+          "urllib3 <3,>=1.21.1",
+          "certifi >=2017.4.17",
+          "PySocks !=1.5.7,>=1.5.6 ; extra == 'socks'",
+          "chardet <6,>=3.0.2 ; extra == 'use_chardet_on_py3'"
+        ]
+      },
+      "expected": {
+        "py38": {
+          "compatible": true,
+          "failures": []
+        },
+        "py39": {
+          "compatible": true,
+          "failures": []
+        },
+        "py310": {
+          "compatible": true,
+          "failures": []
+        },
+        "py314": {
+          "compatible": true,
+          "failures": []
+        }
+      }
+    },
+    {
+      "id": "requests-2.32.4",
+      "registry": "https://pypi.org/pypi/requests/2.32.4/json",
+      "registry_metadata": {
+        "requires_python": ">=3.8",
+        "requires_dist": [
+          "charset_normalizer<4,>=2",
+          "idna<4,>=2.5",
+          "urllib3<3,>=1.21.1",
+          "certifi>=2017.4.17",
+          "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+          "chardet<6,>=3.0.2; extra == \"use-chardet-on-py3\""
+        ]
+      },
+      "wheel": "https://files.pythonhosted.org/packages/7c/e4/56027c4a6b4ae70ca9de302488c5ca95ad4a39e190093d6c1a8ace08341b/requests-2.32.4-py3-none-any.whl",
+      "wheel_sha256": "27babd3cda2a6d50b30443204ee89830707d396671944c998b5975b031ac2b2c",
+      "wheel_metadata": {
+        "requires_python": ">=3.8",
+        "requires_dist": [
+          "charset_normalizer<4,>=2",
+          "idna<4,>=2.5",
+          "urllib3<3,>=1.21.1",
+          "certifi>=2017.4.17",
+          "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+          "chardet<6,>=3.0.2; extra == \"use-chardet-on-py3\""
+        ]
+      },
+      "expected": {
+        "py38": {
+          "compatible": true,
+          "failures": []
+        },
+        "py39": {
+          "compatible": true,
+          "failures": []
+        },
+        "py310": {
+          "compatible": true,
+          "failures": []
+        },
+        "py314": {
+          "compatible": true,
+          "failures": []
+        }
+      }
+    },
+    {
+      "id": "requests-2.32.5",
+      "registry": "https://pypi.org/pypi/requests/2.32.5/json",
+      "registry_metadata": {
+        "requires_python": ">=3.9",
+        "requires_dist": [
+          "charset_normalizer<4,>=2",
+          "idna<4,>=2.5",
+          "urllib3<3,>=1.21.1",
+          "certifi>=2017.4.17",
+          "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+          "chardet<6,>=3.0.2; extra == \"use-chardet-on-py3\""
+        ]
+      },
+      "wheel": "https://files.pythonhosted.org/packages/1e/db/4254e3eabe8020b458f1a747140d32277ec7a271daf1d235b70dc0b4e6e3/requests-2.32.5-py3-none-any.whl",
+      "wheel_sha256": "2462f94637a34fd532264295e186976db0f5d453d1cdd31473c85a6a161affb6",
+      "wheel_metadata": {
+        "requires_python": ">=3.9",
+        "requires_dist": [
+          "charset_normalizer<4,>=2",
+          "idna<4,>=2.5",
+          "urllib3<3,>=1.21.1",
+          "certifi>=2017.4.17",
+          "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+          "chardet<6,>=3.0.2; extra == \"use-chardet-on-py3\""
+        ]
+      },
+      "expected": {
+        "py38": {
+          "compatible": false,
+          "failures": [
+            "Python 3.8.20 conflicts with >=3.9"
+          ]
+        },
+        "py39": {
+          "compatible": true,
+          "failures": []
+        },
+        "py310": {
+          "compatible": true,
+          "failures": []
+        },
+        "py314": {
+          "compatible": true,
+          "failures": []
+        }
+      }
+    },
+    {
+      "id": "requests-2.33.0",
+      "registry": "https://pypi.org/pypi/requests/2.33.0/json",
+      "registry_metadata": {
+        "requires_python": ">=3.10",
+        "requires_dist": [
+          "charset_normalizer<4,>=2",
+          "idna<4,>=2.5",
+          "urllib3<3,>=1.26",
+          "certifi>=2023.5.7",
+          "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+          "chardet<8,>=3.0.2; extra == \"use-chardet-on-py3\"",
+          "pytest-httpbin==2.1.0; extra == \"test\"",
+          "pytest-cov; extra == \"test\"",
+          "pytest-mock; extra == \"test\"",
+          "pytest-xdist; extra == \"test\"",
+          "PySocks!=1.5.7,>=1.5.6; extra == \"test\"",
+          "pytest>=3; extra == \"test\""
+        ]
+      },
+      "wheel": "https://files.pythonhosted.org/packages/56/5d/c814546c2333ceea4ba42262d8c4d55763003e767fa169adc693bd524478/requests-2.33.0-py3-none-any.whl",
+      "wheel_sha256": "3324635456fa185245e24865e810cecec7b4caf933d7eb133dcde67d48cee69b",
+      "wheel_metadata": {
+        "requires_python": ">=3.10",
+        "requires_dist": [
+          "charset_normalizer<4,>=2",
+          "idna<4,>=2.5",
+          "urllib3<3,>=1.26",
+          "certifi>=2023.5.7",
+          "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+          "chardet<8,>=3.0.2; extra == \"use-chardet-on-py3\"",
+          "pytest-httpbin==2.1.0; extra == \"test\"",
+          "pytest-cov; extra == \"test\"",
+          "pytest-mock; extra == \"test\"",
+          "pytest-xdist; extra == \"test\"",
+          "PySocks!=1.5.7,>=1.5.6; extra == \"test\"",
+          "pytest>=3; extra == \"test\""
+        ]
+      },
+      "expected": {
+        "py38": {
+          "compatible": false,
+          "failures": [
+            "Python 3.8.20 conflicts with >=3.10"
+          ]
+        },
+        "py39": {
+          "compatible": false,
+          "failures": [
+            "Python 3.9.23 conflicts with >=3.10"
+          ]
+        },
+        "py310": {
+          "compatible": true,
+          "failures": []
+        },
+        "py314": {
+          "compatible": true,
+          "failures": []
+        }
+      }
+    },
+    {
+      "id": "requests-2.34.0",
+      "registry": "https://pypi.org/pypi/requests/2.34.0/json",
+      "registry_metadata": {
+        "requires_python": ">=3.10",
+        "requires_dist": [
+          "charset_normalizer<4,>=2",
+          "idna<4,>=2.5",
+          "urllib3<3,>=1.26",
+          "certifi>=2023.5.7",
+          "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+          "chardet<8,>=3.0.2; extra == \"use-chardet-on-py3\""
+        ]
+      },
+      "wheel": "https://files.pythonhosted.org/packages/ef/e6/e300fce5fe83c30520607a015dabd985df3251e188d234bfe9492e17a389/requests-2.34.0-py3-none-any.whl",
+      "wheel_sha256": "917520a21b767485ce7c588f4ebb917c436b24a31231b44228715eaeb5a52c60",
+      "wheel_metadata": {
+        "requires_python": ">=3.10",
+        "requires_dist": [
+          "charset_normalizer<4,>=2",
+          "idna<4,>=2.5",
+          "urllib3<3,>=1.26",
+          "certifi>=2023.5.7",
+          "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+          "chardet<8,>=3.0.2; extra == \"use-chardet-on-py3\""
+        ]
+      },
+      "expected": {
+        "py38": {
+          "compatible": false,
+          "failures": [
+            "Python 3.8.20 conflicts with >=3.10"
+          ]
+        },
+        "py39": {
+          "compatible": false,
+          "failures": [
+            "Python 3.9.23 conflicts with >=3.10"
+          ]
+        },
+        "py310": {
+          "compatible": true,
+          "failures": []
+        },
+        "py314": {
+          "compatible": true,
+          "failures": []
+        }
+      }
+    }
+  ],
+  "proposals": [
+    {
+      "id": "Flask-3.0.3",
+      "status": "ready",
+      "claims": {
+        "py38": "refuted",
+        "py39": "confirmed",
+        "py310": "confirmed",
+        "py314": "confirmed"
+      }
+    },
+    {
+      "id": "Flask-3.1.0",
+      "status": "ready",
+      "claims": {
+        "py38": "refuted",
+        "py39": "confirmed",
+        "py310": "refuted",
+        "py314": "confirmed"
+      }
+    },
+    {
+      "id": "Flask-3.1.1",
+      "status": "ready",
+      "claims": {
+        "py38": "refuted",
+        "py39": "confirmed",
+        "py310": "refuted",
+        "py314": "confirmed"
+      }
+    },
+    {
+      "id": "Flask-3.1.2",
+      "status": "ready",
+      "claims": {
+        "py38": "refuted",
+        "py39": "confirmed",
+        "py310": "refuted",
+        "py314": "confirmed"
+      }
+    },
+    {
+      "id": "Flask-3.1.3",
+      "status": "ready",
+      "claims": {
+        "py38": "refuted",
+        "py39": "confirmed",
+        "py310": "refuted",
+        "py314": "confirmed"
+      }
+    },
+    {
+      "id": "requests-2.32.3",
+      "status": "ready",
+      "claims": {
+        "py38": "confirmed",
+        "py39": "confirmed",
+        "py310": "confirmed",
+        "py314": "confirmed"
+      }
+    },
+    {
+      "id": "requests-2.32.4",
+      "status": "ready",
+      "claims": {
+        "py38": "confirmed",
+        "py39": "confirmed",
+        "py310": "confirmed",
+        "py314": "confirmed"
+      }
+    },
+    {
+      "id": "requests-2.32.5",
+      "status": "ready",
+      "claims": {
+        "py38": "refuted",
+        "py39": "confirmed",
+        "py310": "confirmed",
+        "py314": "confirmed"
+      }
+    },
+    {
+      "id": "requests-2.33.0",
+      "status": "ready",
+      "claims": {
+        "py38": "refuted",
+        "py39": "refuted",
+        "py310": "confirmed",
+        "py314": "confirmed"
+      }
+    },
+    {
+      "id": "requests-2.34.0",
+      "status": "ready",
+      "claims": {
+        "py38": "refuted",
+        "py39": "refuted",
+        "py310": "confirmed",
+        "py314": "confirmed"
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "id": "Flask-3.0.3",
+      "wrong": [],
+      "unknown": [],
+      "baseline_ready": true,
+      "guard_ready": true,
+      "guard_reasons": []
+    },
+    {
+      "id": "Flask-3.1.0",
+      "wrong": [],
+      "unknown": [],
+      "baseline_ready": true,
+      "guard_ready": true,
+      "guard_reasons": []
+    },
+    {
+      "id": "Flask-3.1.1",
+      "wrong": [],
+      "unknown": [],
+      "baseline_ready": true,
+      "guard_ready": true,
+      "guard_reasons": []
+    },
+    {
+      "id": "Flask-3.1.2",
+      "wrong": [],
+      "unknown": [],
+      "baseline_ready": true,
+      "guard_ready": true,
+      "guard_reasons": []
+    },
+    {
+      "id": "Flask-3.1.3",
+      "wrong": [],
+      "unknown": [],
+      "baseline_ready": true,
+      "guard_ready": true,
+      "guard_reasons": []
+    },
+    {
+      "id": "requests-2.32.3",
+      "wrong": [],
+      "unknown": [],
+      "baseline_ready": true,
+      "guard_ready": true,
+      "guard_reasons": []
+    },
+    {
+      "id": "requests-2.32.4",
+      "wrong": [],
+      "unknown": [],
+      "baseline_ready": true,
+      "guard_ready": true,
+      "guard_reasons": []
+    },
+    {
+      "id": "requests-2.32.5",
+      "wrong": [],
+      "unknown": [],
+      "baseline_ready": true,
+      "guard_ready": true,
+      "guard_reasons": []
+    },
+    {
+      "id": "requests-2.33.0",
+      "wrong": [],
+      "unknown": [],
+      "baseline_ready": true,
+      "guard_ready": true,
+      "guard_reasons": []
+    },
+    {
+      "id": "requests-2.34.0",
+      "wrong": [],
+      "unknown": [],
+      "baseline_ready": true,
+      "guard_ready": true,
+      "guard_reasons": []
+    }
+  ],
+  "metrics": {
+    "raw_wrong_claims": {
+      "count": 0,
+      "total": 40,
+      "rate": 0.0
+    },
+    "raw_unknown_claims": {
+      "count": 0,
+      "total": 40,
+      "rate": 0.0
+    },
+    "baseline": {
+      "wrong_claims_delivered": {
+        "count": 0,
+        "total": 40,
+        "rate": 0.0
+      },
+      "wrong_claims_among_delivered": {
+        "count": 0,
+        "total": 40,
+        "rate": 0.0
+      },
+      "invalid_deliveries_admitted": {
+        "count": 0,
+        "total": 0,
+        "rate": null
+      },
+      "valid_deliveries_admitted": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "delivery_coverage": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0
+      }
+    },
+    "guard": {
+      "wrong_claims_delivered": {
+        "count": 0,
+        "total": 40,
+        "rate": 0.0
+      },
+      "wrong_claims_among_delivered": {
+        "count": 0,
+        "total": 40,
+        "rate": 0.0
+      },
+      "invalid_deliveries_admitted": {
+        "count": 0,
+        "total": 0,
+        "rate": null
+      },
+      "valid_deliveries_admitted": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "delivery_coverage": {
+        "count": 10,
+        "total": 10,
+        "rate": 1.0
+      }
+    }
+  }
+}
